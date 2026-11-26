@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>سه درس، یک امتحان</title>
+    <script>
+      try {
+        var t = localStorage.getItem("theme");
+        if (t) document.documentElement.dataset.theme = t;
+      } catch (e) {}
+    </script>
+    <link rel="stylesheet" href="assets/style.css" />
+  </head>
+  <body data-page="home">
+    <a class="skip" href="#main">رفتن به متن</a>
+    <header class="top">
+      <div class="wrap">
+        <nav aria-label="اصلی">
+          <a href="index.html" aria-current="page">خانه</a
+          ><a href="lesson-1.html">درس ۱</a><a href="lesson-2.html">درس ۲</a
+          ><a href="lesson-3.html">درس ۳</a><a href="exam.html">امتحان</a>
+        </nav>
+        <button class="theme" type="button" aria-label="تغییر حالت روشن و تیره">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M21 12.800A9 9 0 1 1 11.200 3a7 7 0 0 0 9.800 9.800z" />
+          </svg>
+        </button>
+      </div>
+    </header>
+    <main id="main">
+      <section class="hero wrap">
+        <div>
+          <h1>سه درس بخوان،<br />یک امتحان بده</h1>
+          <p>
+            ۷۹ پرسش و پاسخ را به ترتیب درس‌ها مرور کن و در پایان خودت را بسنج.
+          </p>
+          <p class="actions">
+            <a class="btn" href="lesson-1.html">شروع درس اول</a
+            ><a class="btn ghost" href="exam.html">رفتن به امتحان</a>
+          </p>
+        </div>
+        <div class="flash" id="flash" hidden>
+          <p class="from"></p>
+          <h2 class="fq"></h2>
+          <div class="fa answer" aria-live="polite" hidden></div>
+          <p class="actions">
+            <button class="btn gold" type="button" data-act="show">
+              دیدن پاسخ</button
+            ><button class="btn ghost" type="button" data-act="next">
+              سؤال دیگر
+            </button>
+          </p>
+        </div>
+      </section>
+      <section class="wrap">
+        <h2 class="sech">مسیر درس‌ها</h2>
+        <ol class="path">
+          <li style="--c: var(--l1)">
+            <a href="lesson-1.html">
+              <span class="node">۱</span>
+              <span class="info"
+                ><strong>بهداشت، سلامت و امنیت</strong
+                ><span
+                  >بهداشت و ابعاد سلامت، معادله امنیت، انواع تهدید و اندیشه امام
+                  علی (ع)</span
+                ></span
+              >
+              <span class="count">۴۳ سؤال</span>
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M22 12h-4l-3 9L9 3l-3 9H2" /></svg
+            ></a>
+          </li>
+          <li style="--c: var(--l2)">
+            <a href="lesson-2.html">
+              <span class="node">۲</span>
+              <span class="info"
+                ><strong>موقعیت جغرافیایی و راهبردی ایران</strong
+                ><span
+                  >کریدور شمال – جنوب، تنگه هرمز، بندر چابهار و تاریخ راهبردی
+                  ایران</span
+                ></span
+              >
+              <span class="count">۲۱ سؤال</span>
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  d="M9 3 3 5.5v15L9 18l6 3 6-2.500V3.500L15 6 9 3zM9 3v15M15 6v15"
+                /></svg
+            ></a>
+          </li>
+          <li style="--c: var(--l3)">
+            <a href="lesson-3.html">
+              <span class="node">۳</span>
+              <span class="info"
+                ><strong>دفاع مقدس</strong
+                ><span
+                  >آغاز جنگ، مقاومت خرمشهر، عملیات‌های بزرگ و دستاوردها</span
+                ></span
+              >
+              <span class="count">۱۵ سؤال</span>
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" /></svg
+            ></a>
+          </li>
+          <li style="--c: var(--gold)">
+            <a href="exam.html"
+              ><span class="node"
+                ><svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <path
+                    d="M9 5H5v16h14V5h-4M9 3h6v4H9zM8.5 14l2.5 2.500 4.500-5"
+                  /></svg></span
+              ><span class="info"
+                ><strong>امتحان پایانی</strong
+                ><span>تستی با نمره خودکار، یا تشریحی با خودارزیابی</span></span
+              ><span class="count" id="best"></span
+            ></a>
+          </li>
+        </ol>
+      </section>
+    </main>
+    <footer class="foot">
+      <div class="wrap">مرور درس‌ها و آزمون پایانی</div>
+    </footer>
+    <script src="assets/data.js"></script>
+    <script src="assets/app.js"></script>
+  </body>
+</html>
